@@ -195,7 +195,7 @@ function show(s) {
   if (s.score && s.divineStyle === 'art') { drawWorld(s.score); artThumb(s.score); } else artThumb('theme/divine-art.json');
   lay(s); follow();
   const reel = film(s), best = reel && reel.shots.length && (reel.shots.find(q => reel.drops.length && Math.abs(q[1] - reel.drops[0][0]) < 1500) || reel.shots[0]);
-  const real = best ? best[0] : 'storm', tile = $('real-shot');
+  const real = best ? best[0] : 'tealstorm', tile = $('real-shot');
   if (tile.dataset.of !== real) { tile.dataset.of = real; small(real, tile); }
 
   $('sonoverse').setAttribute('aria-pressed', !!s.sonoOpen);

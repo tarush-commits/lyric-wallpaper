@@ -2,6 +2,8 @@
 
 A Windows app that shows live Spotify lyrics on the desktop, behind the icons. Each song gets a world made from its own cover.
 
+**[Download the app](https://github.com/tarushstar-commits/lyric-wallpaper/releases/latest)** for 64-bit Windows. It is one .exe and needs no installer.
+
 Build it with Microsoft's .NET 10 SDK, from the `app` folder:
 
     dotnet publish -c Release -o ..\out
@@ -21,6 +23,9 @@ Settings, artwork and the log are in `%LOCALAPPDATA%\LyricWallpaper`.
 Version 3.9.0. It differs from the author's own build in a few places: the start picture is a plain placeholder instead of a real album cover, one song's hand-made scene is left out, and so are seven photos whose licence could not be confirmed.
 
 "Divinity" needs Claude Code installed and signed in on the computer.
+
+## Licence
+The code of Lyric Wallpaper is under the [MIT licence](LICENSE). That covers only this project's own work. The photos, space maps, fonts, models and libraries stay under their own licences, listed below and in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 ## Credits
 - Photos: [PHOTO-CREDITS.md](PHOTO-CREDITS.md) (CC BY 2.0)
