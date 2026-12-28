@@ -1,0 +1,36 @@
+<!DOCTYPE html><meta charset="utf-8"><title>working</title><style>body{margin:0;background:#000;overflow:hidden}canvas{width:100vw;height:100vh;display:block}#o{position:fixed;left:8px;top:8px;color:#fff;font:14px monospace;margin:0;white-space:pre}</style><canvas id="c"></canvas><pre id="o"></pre>
+<!-- Each new effect by itself. Serve the source folder and open dev/fx_look.html?show=sun&t=3 for a still, or add &run=6 to measure it moving for six seconds. -->
+<base href="../web/"><script src="sono-gl.js"></script><script src="fx.js"></script>
+<script>
+const q = new URLSearchParams(location.search), out = document.getElementById('o'), say = t => { out.textContent += t + '\n'; };
+const VIEW = Math.tan(19 * Math.PI / 180), sub = (a, b) => a.map((v, i) => v - b[i]), dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], unit = a => { const l = Math.hypot(...a); return a.map(v => v / l); }, cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+const eyeAt = (yaw, pitch, dist) => { const cp = Math.cos(pitch), back = [cp * Math.sin(yaw), Math.sin(pitch), cp * Math.cos(yaw)], F = back.map(v => -v), R = unit(cross(F, [0, 1, 0])), U = cross(R, F); return { F, R, U, eye: back.map(v => v * dist) }; };
+const matrix = (R_, U_, F_, lens, sh) => { const m = new Float32Array(16); for (let i = 0; i < 3; i++) { m[i * 4] = R_[i] / lens[0] - sh[0] * F_[i]; m[i * 4 + 1] = U_[i] / lens[1] - sh[1] * F_[i]; m[i * 4 + 2] = 0; m[i * 4 + 3] = F_[i]; } return m; };
+let c, sky, ball, stream;
+function frame(show, t) {
+  const gl = c.gl, W = innerWidth, H = innerHeight, k = Math.min(devicePixelRatio || 1, 1.25), s = c.begin(Math.round(W * k), Math.round(H * k), 1), aspect = W / H, lens = [VIEW * aspect, VIEW], pix = 2 * VIEW / s.h, shift = [0, 0], id = new Float32Array([1, 0, 0, 0, 1, 0, 0, 0, 1]);
+  const dist = +(q.get('dist') || { sun: 9, hole: 34 }[show] || 1.9), { F, R, U, eye } = eyeAt(.5 + (show === 'hole' ? t * .03 : 0), +(q.get('pitch') || (show === 'stream' ? .6 : .16)), dist), view = { F, R, U, lens, shift }, C = eye.map(v => -v), full = [0, 0, 1, 1], hue = (q.get('hue') || '1,.72,.45').split(',').map(Number), other = [.45, .62, 1]; let fog = 0;
+  c.onto(s); gl.disable(gl.BLEND); gl.clearColor(0, 0, 0, 1); gl.clear(gl.COLOR_BUFFER_BIT);
+  if (show === 'sun' || show === 'hole' || show === 'fire') { c.use('skyDraw', { ...view, sky: sky.t[0], gain: .9 }); c.screen(); }
+  if (show === 'sun') { c.over(); c.use('sun', { ...view, box: full, C, hue, now: t, pix, beat: 0, M: id }); c.patch(); }
+  if (show === 'hole') { c.over(); c.use('hole', { ...view, box: full, C, sky: sky.t[0], hot: [1, .80, .55], cool: [1, .36, .10], M: id, now: t, gain: 1, beat: 0, bend: 1, steps: 64 }); c.patch(); }
+  if (show === 'fire') { c.over(); const a = +(q.get('way') || .35); c.use('fire', { box: [0, 0, .75 * 9 / 16, .75], way: [Math.cos(a), Math.sin(a)], hue, now: t, gain: 1 }); c.patch(); }
+  if (show === 'jump' || show === 'warp') { c.add(); c.use('warp', { middle: [.5, .56], clear: show === 'jump' ? .20 : 0, aspect, run: t * .55, much: 1, stretch: +(q.get('stretch') || .7), high: s.h, hue, other, rings: 4 }); c.screen(); }
+  if (show === 'jump' || show === 'shell') { c.add(); c.dots(ball, 'shell', { middle: [0, .12], size: [.40 / aspect, .40], now: t, form: Math.min(1, t / 3), turn: t * .25, gain: 2.4, small: 1.35 * s.h / 1080, hue, other }); }
+  if (show === 'stream') { c.add(); c.dots(stream, 'stream', { V: matrix(R, U, F, lens, shift), eye, hand: [.35, .2, +(q.get('hand') || 1)], scale: 2.1 * s.h / 1080, gain: 1, now: t }); }
+  c.end({ now: t, fog, dive: 0, light: 1, air: [.5, .6, .8], sunlit: [1, 1, 1], middle: [.5, .5] });
+}
+(async () => { try {
+  for (const k of Object.keys(Cosmos.SOURCES)) if (/^(height|ground)|^planet$/.test(k)) delete Cosmos.SOURCES[k];
+  c = new Cosmos(document.getElementById('c')); const d = c.gl.getExtension('WEBGL_debug_renderer_info'); let t = performance.now(); await c.ready(); say(`${c.gl.getParameter(d ? d.UNMASKED_RENDERER_WEBGL : c.gl.RENDERER)}\nready in ${Math.round(performance.now() - t)} ms`);
+  sky = c.cube(1024, 1); for (let i = 0; i < 6; i++) c.side(sky, 'sky', { seed: [.3, .6, .2], c1: [.9, .5, .3], c2: [.3, .5, .9], c3: [1, .55, .6] });
+  ball = c.points(Fx.ball(9000)); stream = c.points(Fx.stream(40000));
+  if (q.get('look') !== null) out.remove();
+  if (!q.get('run')) { frame(q.get('show'), +(q.get('t') || 3)); c.gl.finish(); say('error ' + c.gl.getError()); document.title = 'done'; return; }
+  const secs = +q.get('run'); for (const show of (q.get('show') || 'sun,hole,fire,jump,stream').split(',')) { const gaps = []; let last = 0, began = 0; await new Promise(ok => { const go = now => { began ||= now; if (last) gaps.push(now - last); last = now; frame(show, (now - began) / 1000); if (now - began < secs * 1000) requestAnimationFrame(go); else ok(); }; requestAnimationFrame(go); });
+    // the chip's own time for one frame, the queue emptied before and after
+    const p = new Uint8Array(4), g = c.gl, sync = () => { g.bindFramebuffer(g.FRAMEBUFFER, null); g.readPixels(0, 0, 1, 1, g.RGBA, g.UNSIGNED_BYTE, p); }; sync(); const a = performance.now(); for (let i = 0; i < 20; i++) { frame(show, 3 + i * .03); } sync(); const ms = (performance.now() - a) / 20;
+    gaps.sort((x, y) => x - y); say(`${show}: ${(gaps.length / secs).toFixed(0)} a second, middle ${gaps[gaps.length >> 1].toFixed(1)} ms, slowest hundredth ${gaps[Math.floor(gaps.length * .99)].toFixed(1)} ms, one frame costs ${ms.toFixed(1)} ms, error ${g.getError()}`); }
+  document.title = 'done';
+} catch (e) { say('FAILED ' + e.message); document.title = 'failed'; } })();
+</script>

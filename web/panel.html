@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lyric Wallpaper</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<section id="stage" aria-label="Preview of the wallpaper">
+  <div id="world"><div class="plate"></div><div class="plate"></div></div>
+  <div id="figure"></div>
+  <div id="words"><h1 id="title"></h1><p id="artist-name"></p></div>
+  <canvas id="touch"></canvas>
+  <div id="dark"></div>
+  <header>
+    <button id="power" role="switch" aria-checked="false" aria-label="Live wallpaper"><i class="switch"></i><span><b>Lyric Wallpaper</b><small id="where"></small></span></button>
+    <button id="icons"><i><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7.500" height="7.500" rx="2"/><rect x="13.500" y="3" width="7.500" height="7.500" rx="2"/><rect x="3" y="13.500" width="7.500" height="7.500" rx="2"/><rect x="13.500" y="13.500" width="7.500" height="7.500" rx="2"/></svg></i><span><b></b><small></small></span></button>
+    <button id="sonoverse" aria-pressed="false"><i></i><span><b>Sonoverse</b><small id="planets"></small></span></button>
+    <nav>
+      <button id="minimise" aria-label="Minimise"><svg viewBox="0 0 16 16"><path d="M3 8h10"/></svg></button>
+      <button id="close" aria-label="Close"><svg viewBox="0 0 16 16"><path d="m3.500 3.500 9 9m0-9-9 9"/></svg></button>
+    </nav>
+  </header>
+  <button id="lights">Turn it on</button>
+</section>
+<section id="reel" aria-label="Song">
+  <div id="transport">
+    <button data-press="previous" aria-label="Previous song"><svg viewBox="0 0 256 256"><path d="M208,47.88V208.12a16,16,0,0,1-24.43,13.43L64,146.77V216a8,8,0,0,1-16,0V40a8,8,0,0,1,16,0v69.23L183.57,34.45A15.95,15.95,0,0,1,208,47.88Z"/></svg></button>
+    <button data-press="toggle" id="play" aria-label="Play or pause"><svg viewBox="0 0 256 256"><path class="go" d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/><path class="stop" d="M216,48V208a16,16,0,0,1-16,16H160a16,16,0,0,1-16-16V48a16,16,0,0,1,16-16h40A16,16,0,0,1,216,48ZM96,32H56A16,16,0,0,0,40,48V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V48A16,16,0,0,0,96,32Z"/></svg></button>
+    <button data-press="next" aria-label="Next song"><svg viewBox="0 0 256 256"><path d="M208,40V216a8,8,0,0,1-16,0V146.77L72.43,221.55A15.95,15.95,0,0,1,48,208.12V47.88A15.95,15.95,0,0,1,72.43,34.45L192,109.23V40a8,8,0,0,1,16,0Z"/></svg></button>
+  </div>
+  <time id="now">0:00</time>
+  <div id="strip" role="slider" tabindex="0" aria-label="Position in the song" aria-valuemin="0"><div id="scenes"></div><div id="drops"></div><i id="head"></i></div>
+  <time id="length">0:00</time>
+</section>
+<main>
+  <section id="god">
+    <div class="top"><h2>Divinity</h2><button class="flip" data-ask="divinity" role="switch" aria-label="Divinity"><i class="switch"></i></button></div>
+    <p id="divine"></p>
+    <div id="looks">
+    <div id="look" role="radiogroup" aria-label="Divinity style">
+      <button data-look="real" role="radio"><span class="shot" id="real-shot"></span>Realistic</button>
+      <button data-look="art" role="radio"><canvas class="shot" id="art-shot" width="440" height="190"></canvas>Art</button>
+    </div>
+    <div id="detail" role="radiogroup" aria-label="Realistic picture">
+      <button data-detail="full" role="radio" title="Every pixel of your screen. Works the graphics chip hardest, so it is best on the charger.">Full Res</button><button data-detail="sharp" role="radio" title="Full detail. Works the graphics chip harder.">Sharp</button><button data-detail="cool" role="radio" title="A little softer. Keeps the laptop cooler.">Cool</button>
+    </div>
+    </div>
+    <div class="deeds"><button id="remix">Remix this world</button><button id="poster">Save poster</button></div>
+  </section>
+  <section id="scene">
+    <div class="top"><h2>Scene</h2></div>
+    <div class="row"><span>Artist<small>Stands beside the lyrics</small></span><button class="flip" data-ask="artist" role="switch" aria-label="Artist"><i class="switch"></i></button></div>
+    <div class="row"><span>Duet mode<small>Two voices, one on each side</small></span><button class="flip" data-ask="duet" role="switch" aria-label="Duet mode"><i class="switch"></i></button></div>
+    <div class="row"><span>Rain on the glass<small>For rainy and sad songs</small></span><button class="flip" data-ask="rain" role="switch" aria-label="Rain on the glass"><i class="switch"></i></button></div>
+    <div class="row"><span>Words appear on</span><div id="side" role="radiogroup" aria-label="Words appear on">
+      <button data-side="left" role="radio" aria-label="Left"><svg viewBox="0 0 48 28"><path d="M6 9h15M6 14.500h11M6 20h13"/><path class="man" d="M27 28c0-6 3-8 6-8.500v-2A5.500 6 0 1 1 38 17.500v2c4 .5 6 3 6 8.500Z"/></svg></button>
+      <button data-side="right" role="radio" aria-label="Right"><svg viewBox="0 0 48 28"><path d="M27 9h15M27 14.500h11M27 20h13"/><path class="man" d="M4 28c0-6 3-8 6-8.500v-2A5.500 6 0 1 1 15 17.500v2c4 .5 6 3 6 8.500Z"/></svg></button></div></div>
+    <div class="row"><span>Lyrics timing<small id="hint"></small></span><div id="timing"><button id="later" aria-label="Show lyrics later"><svg viewBox="0 0 16 16"><path d="M3 8h10"/></svg></button><output id="offset"></output><button id="sooner" aria-label="Show lyrics sooner"><svg viewBox="0 0 16 16"><path d="M3 8h10M8 3v10"/></svg></button></div></div>
+  </section>
+  <section id="pointer">
+    <div class="top"><h2>Pointer</h2><button class="flip" data-ask="hover" role="switch" aria-label="Hover effects"><i class="switch"></i></button></div>
+    <p>How it reacts when you move over it.</p>
+    <div id="styles" role="group" aria-label="Hover effects to use">
+      <button data-style="lyrics"><svg viewBox="0 0 84 52"><g class="a"><path d="M12 38 20 15l8 23M15 31h10"/></g><g class="b"><path d="M37 38V15h7a5.500 5.500 0 0 1 0 11h-7 8a6 6 0 0 1 0 12Z"/></g><g class="c"><path d="M74 19a10 11.500 0 1 0 0 15"/></g></svg>Magnetic<br>lyrics</button>
+      <button data-style="trail"><svg viewBox="0 0 84 52"><path class="ribbon" pathLength="1" d="M8 40C20 6 34 8 40 26s18 18 34-14"/><circle cx="74" cy="12" r="4.500"/></svg>Song<br>trail</button>
+      <button data-style="dots"><svg viewBox="0 0 84 52" id="dotted"></svg>Glowing<br>dots</button>
+    </div>
+    <div class="row last"><span>Sonoverse when music stops</span><button class="flip" data-ask="sonoDrift" role="switch" aria-label="Sonoverse when music stops"><i class="switch"></i></button></div>
+    <div class="row last"><span>Start with Windows</span><button class="flip" data-ask="startup" role="switch" aria-label="Start with Windows"><i class="switch"></i></button></div>
+  </section>
+</main>
+<script src="ribbon.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

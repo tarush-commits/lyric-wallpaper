@@ -1,0 +1,1880 @@
+{
+"haze": {
+"what": "orange haze over low hills, big pale sun upper left; sky and light stand still",
+"by": "Linda Tanner",
+"sun": [
+9,
+19
+],
+"still": true
+},
+"violetdusk": {
+"what": "violet clouds after sunset over a dark plain",
+"by": "Chris Barber",
+"sun": [
+54,
+73
+]
+},
+"blackwaves": {
+"what": "black and white storm waves breaking on rocks; open water",
+"by": "Barbara Walsh",
+"sun": [
+11,
+98
+],
+"water": 60
+},
+"wavewall": {
+"what": "giant wave exploding over a sea wall and small lighthouse, grey storm sky",
+"by": "Ben Salter",
+"sun": [
+27,
+81
+]
+},
+"goldwaves": {
+"what": "golden storm waves at sunset, spray everywhere; open water",
+"by": "Gareth Thompson",
+"sun": [
+66,
+17
+],
+"water": 38
+},
+"motorway": {
+"what": "motorway interchange at night, long light trails in blue hills",
+"by": "Graeae Eye",
+"sun": [
+78,
+33
+]
+},
+"skyline": {
+"what": "city skyline at blue hour with towers and clouds",
+"by": "Michael Rehfeldt",
+"sun": [
+0,
+67
+]
+},
+"lanterns": {
+"what": "hundreds of glowing paper lanterns rising into a night sky over a city",
+"by": "Rachel Kramer",
+"sun": [
+60,
+56
+]
+},
+"neonstreet": {
+"what": "neon signs over a night street in Japan, dark car passing",
+"by": "Jose Antonio Navas",
+"sun": [
+21,
+14
+]
+},
+"redtunnel": {
+"what": "endless red light tunnel in blackness; sky and light stand still",
+"by": "honeymoon music",
+"sun": [
+51,
+78
+],
+"still": true
+},
+"beams": {
+"what": "white and blue laser beams bursting up from one point in black; sky and light stand still",
+"by": "ghaya alghaya",
+"sun": [
+41,
+88
+],
+"still": true
+},
+"lightspeed": {
+"what": "blue and green light streaks racing past, like speed of light; sky and light stand still",
+"by": "Martin Barland",
+"sun": [
+43,
+98
+],
+"still": true
+},
+"fogtrees": {
+"what": "row of bare trees along a road in blue fog",
+"by": "Justin Baeder",
+"sun": [
+53,
+0
+]
+},
+"fogroad": {
+"what": "empty wet highway beside black pines in green fog",
+"by": "Adrian Wallace",
+"sun": [
+39,
+0
+]
+},
+"dirtroad": {
+"what": "dirt road between fence posts vanishing in pink mist",
+"by": "José Antonio Gil Martínez",
+"sun": [
+47,
+0
+]
+},
+"lonetree": {
+"what": "single bare tree beside an empty road in fog",
+"by": "August Brill",
+"sun": [
+31,
+2
+]
+},
+"parklamp": {
+"what": "winding park path with a lamp post in blue morning fog",
+"by": "Charles D P Miller",
+"sun": [
+22,
+0
+]
+},
+"mistpines": {
+"what": "steep pine forest in torn mist",
+"by": "Mike Boehmer",
+"sun": [
+18,
+0
+]
+},
+"mistriver": {
+"what": "small river rushing through a misty blue forest",
+"by": "Chris M Morris",
+"sun": [
+56,
+0
+]
+},
+"orangefirs": {
+"what": "burning orange sky behind black fir trees",
+"by": "PabloEvans",
+"sun": [
+41,
+58
+]
+},
+"redridge": {
+"what": "blood red sunset over black mountains and bare trees",
+"by": "nociveglia",
+"sun": [
+82,
+55
+]
+},
+"redwoods": {
+"what": "sun between giant redwood trunks; sky and light stand still",
+"by": "Diricia De Wet",
+"sun": [
+98,
+0
+],
+"still": true
+},
+"forestfire": {
+"what": "low fire burning through a forest floor, smoke",
+"by": "John S. Quarterman",
+"sun": [
+23,
+0
+]
+},
+"violetvolcano": {
+"what": "black cone of a volcano under violet dusk clouds",
+"by": "Hirosi Itô",
+"sun": [
+98,
+25
+]
+},
+"eruption": {
+"what": "volcano erupting at night, rivers of lava, red clouds",
+"by": "2 TOP",
+"sun": [
+49,
+36
+]
+},
+"bluehill": {
+"what": "one dark hill in deep blue fog",
+"by": "Peyman Zehtab Fard",
+"sun": [
+38,
+0
+]
+},
+"bromo": {
+"what": "smoking volcano craters above mist at dawn",
+"by": "Lisa Cyr",
+"sun": [
+0,
+9
+]
+},
+"golddunes": {
+"what": "golden desert dunes with deep shadows",
+"by": "Think Draw",
+"sun": [
+77,
+28
+]
+},
+"dunes": {
+"what": "soft desert dunes under a pale evening sun",
+"by": "Vineet K",
+"sun": [
+89,
+0
+]
+},
+"pinkpines": {
+"what": "pink sunset clouds over black pines and snow",
+"by": "Dawn Ellner",
+"sun": [
+73,
+20
+]
+},
+"snowroad": {
+"what": "car on a dark snowy forest road at dusk, blue",
+"by": "marksontok",
+"sun": [
+43,
+0
+]
+},
+"snowpath": {
+"what": "white path between snow covered firs",
+"by": "Justin Russell",
+"sun": [
+73,
+83
+]
+},
+"cabin": {
+"what": "snowed in cabin in the woods, two warm lit windows",
+"by": "petter palander",
+"sun": [
+66,
+89
+]
+},
+"snowfield": {
+"what": "empty snowfield and dark trees in white mist",
+"by": "Shayan (USA)",
+"sun": [
+47,
+80
+]
+},
+"snowstreet": {
+"what": "snowed in street at dawn, warm street lamps, power lines",
+"by": "Charles Carper",
+"sun": [
+75,
+3
+]
+},
+"pinestars": {
+"what": "milky way over the silhouettes of pines",
+"by": "Nimish Gogri",
+"sun": [
+56,
+41
+]
+},
+"galaxyband": {
+"what": "milky way across a violet star sky",
+"by": "Lucas Jampietro",
+"sun": [
+59,
+58
+],
+"horizon": 100
+},
+"crookedtree": {
+"what": "crooked tree under stars and dark clouds, palms",
+"by": "Esmar Abdul Hamid",
+"sun": [
+39,
+28
+]
+},
+"tealstars": {
+"what": "teal milky way over black treetops",
+"by": "matthewwu88",
+"sun": [
+47,
+31
+]
+},
+"violetrays": {
+"what": "violet and pink rays of dawn over bare trees",
+"by": "Jennifer C.",
+"sun": [
+99,
+64
+]
+},
+"aurora": {
+"what": "green northern lights behind dark clouds",
+"by": "James Southorn",
+"sun": [
+90,
+33
+]
+},
+"andromeda": {
+"what": "great spiral galaxy tilted in deep space",
+"by": "MIRAHORIAN DAN",
+"sun": [
+47,
+47
+],
+"horizon": 100
+},
+"twogalaxies": {
+"what": "two spiral galaxies pulling at each other",
+"by": "NASA Remix Man",
+"sun": [
+33,
+52
+],
+"horizon": 100
+},
+"bluestars": {
+"what": "deep blue star sky and milky way over a dark hill",
+"by": "Caleb Zahnd",
+"sun": [
+52,
+38
+]
+},
+"lastlight": {
+"what": "thin orange last light under a star sky, above the clouds; sky and light stand still",
+"by": "Razvan Orendovici",
+"sun": [
+19,
+52
+],
+"still": true
+},
+"purplestars": {
+"what": "purple milky way rising from the sunset",
+"by": "taymtaym",
+"sun": [
+51,
+70
+]
+},
+"eclipse": {
+"what": "eclipsed sun as a bright crescent behind clouds in black sky; sky and light stand still",
+"by": "SteFou!",
+"sun": [
+40,
+42
+],
+"still": true
+},
+"bloodmoon": {
+"what": "large red moon in black sky; sky and light stand still",
+"by": "lyellnesbitt",
+"sun": [
+68,
+34
+],
+"still": true
+},
+"fullmoon": {
+"what": "huge pale full moon in a blue night above treetops; sky and light stand still",
+"by": "Rachel Kramer",
+"sun": [
+66,
+33
+],
+"still": true
+},
+"moonhalo": {
+"what": "moon with a soft golden halo in black; sky and light stand still",
+"by": "Bart Everson",
+"sun": [
+58,
+55
+],
+"still": true
+},
+"fireline": {
+"what": "line of fire crossing a black plain at night",
+"by": "Jane Gospel",
+"sun": [
+45,
+59
+]
+},
+"bonfire": {
+"what": "huge bonfire of glowing wood; sky and light stand still",
+"by": "sophie",
+"sun": [
+64,
+31
+],
+"still": true
+},
+"lavariver": {
+"what": "rivers of lava and fire, black rock",
+"by": "Maxwell Hamilton",
+"sun": [
+69,
+67
+]
+},
+"flame": {
+"what": "one tall flame in the dark; sky and light stand still",
+"by": "j_arred",
+"sun": [
+43,
+47
+],
+"still": true
+},
+"crater": {
+"what": "glowing red crater, orange steam rising in the night; sky and light stand still",
+"by": "Gael Varoquaux",
+"sun": [
+38,
+75
+],
+"still": true
+},
+"lavalake": {
+"what": "lake of cracked glowing lava; sky and light stand still",
+"by": "Diariocritico de Venezuela",
+"sun": [
+15,
+50
+],
+"still": true
+},
+"smokestacks": {
+"what": "power plant chimneys steaming at dusk",
+"by": "Erich Ferdinand",
+"sun": [
+7,
+64
+]
+},
+"darksmoke": {
+"what": "thick grey smoke billowing",
+"by": "Mike Russell",
+"sun": [
+75,
+95
+],
+"horizon": 100
+},
+"wreck": {
+"what": "shipwreck silhouette in deep blue water; sky and light stand still",
+"by": "Rod Herrea",
+"sun": [
+40,
+0
+],
+"still": true
+},
+"fishschool": {
+"what": "swirling school of fish in bright blue water; sky and light stand still",
+"by": "Joanna Penn",
+"sun": [
+67,
+0
+],
+"still": true
+},
+"kelp": {
+"what": "sunlit kelp forest under water; sky and light stand still",
+"by": "Sharon Mollerus",
+"sun": [
+99,
+0
+],
+"still": true
+},
+"nightfall": {
+"what": "stepped waterfall in a dark forest",
+"by": "James Chew",
+"sun": [
+51,
+98
+]
+},
+"darklake": {
+"what": "still black lake between dark trees at dusk; open water",
+"by": "Mountain/ \\Ash",
+"sun": [
+35,
+8
+],
+"water": 48
+},
+"wheat": {
+"what": "golden wheat field, out of focus",
+"by": "jayneandd",
+"sun": [
+68,
+0
+]
+},
+"bluedusk": {
+"what": "last light under streaming blue evening clouds",
+"by": "Linus Bohman",
+"sun": [
+36,
+72
+]
+},
+"thinlight": {
+"what": "thin gold line of sunset under a heavy teal sky",
+"by": "Jeremy Schultz",
+"sun": [
+9,
+0
+]
+},
+"violetstorm": {
+"what": "violet and pink storm clouds over a black ridge",
+"by": "ADT 04",
+"sun": [
+77,
+53
+]
+},
+"darkrain": {
+"what": "dark rain clouds over a burning orange horizon",
+"by": "Todd Petit",
+"sun": [
+67,
+80
+]
+},
+"sunburst": {
+"what": "sun star on the horizon under scattered golden clouds",
+"by": "John A. Schwamm Sr",
+"sun": [
+69,
+88
+],
+"horizon": 92
+},
+"greycity": {
+"what": "heavy grey cloud ceiling over a far city line",
+"by": "Nikita Kravchuk",
+"sun": [
+55,
+62
+]
+},
+"redfield": {
+"what": "red and pink sunset over a misty field, black tree on the right",
+"by": "Marcel Snuverink",
+"sun": [
+39,
+50
+]
+},
+"pinkfield": {
+"what": "pink sun rising over a misty field; sky and light stand still",
+"by": "Rhonda Oglesby",
+"sun": [
+54,
+0
+],
+"still": true
+},
+"pylons": {
+"what": "power lines and pylons against an orange sunset",
+"by": "Lilach Daniel",
+"sun": [
+84,
+48
+]
+},
+"rainwindow": {
+"what": "red traffic lights blurred behind a rainy window",
+"by": "Wonderlane",
+"sun": [
+58,
+0
+]
+},
+"brownvault": {
+"what": "long brown vaulted tunnel with lamps, wet floor; sky and light stand still",
+"by": "Marcin Grabski",
+"sun": [
+61,
+0
+],
+"still": true
+},
+"stagelight": {
+"what": "pale beams of light falling on an empty dark stage; sky and light stand still",
+"by": "michael dornbierer",
+"sun": [
+62,
+81
+],
+"still": true
+},
+"theatre": {
+"what": "red and gold theatre, dark, small lit stage; sky and light stand still",
+"by": "Iker Merodio",
+"sun": [
+50,
+70
+],
+"still": true
+},
+"oldlighthouse": {
+"what": "old lighthouse against streaked dark sky",
+"by": "Durant Weston",
+"sun": [
+67,
+64
+]
+},
+"moonwave": {
+"what": "wave bursting at a small lighthouse in moonlight, deep blue; open water",
+"by": "Nam Nguyen",
+"sun": [
+36,
+59
+],
+"water": 60
+},
+"purplebolts": {
+"what": "purple sky full of lightning bolts over a black field",
+"by": "ITU Pictures",
+"sun": [
+34,
+31
+]
+},
+"violetbolts": {
+"what": "lightning branching across violet clouds",
+"by": "Jack Fiallos",
+"sun": [
+73,
+69
+],
+"horizon": 100
+},
+"citybolts": {
+"what": "lightning striking behind city lights, dark clouds",
+"by": "msim1238",
+"sun": [
+40,
+98
+],
+"horizon": 95
+},
+"stormfront": {
+"what": "lightning and rain at sunset over a wide valley, violet clouds",
+"by": "MattysFlicks",
+"sun": [
+99,
+77
+],
+"horizon": 84
+},
+"goldcloud": {
+"what": "giant golden cloud lit by evening sun in dark teal sky",
+"by": "Esparta Palma",
+"sun": [
+26,
+38
+],
+"horizon": 100
+},
+"nightclouds": {
+"what": "dark blue night clouds",
+"by": "Chika Watanabe",
+"sun": [
+16,
+77
+]
+},
+"cloudsea": {
+"what": "sea of clouds from above, orange horizon",
+"by": "seligmanwaite",
+"sun": [
+91,
+0
+]
+},
+"greensky": {
+"what": "dark green cloudy sky over a black farm",
+"by": "aπ",
+"sun": [
+14,
+59
+]
+},
+"redsun": {
+"what": "small sun in a dark red sky over hills; sky and light stand still",
+"by": "John Spooner",
+"sun": [
+70,
+47
+],
+"still": true
+},
+"fireworks": {
+"what": "golden fireworks bursting in the night; sky and light stand still",
+"by": "megawheel360",
+"sun": [
+57,
+58
+],
+"still": true
+},
+"redreeds": {
+"what": "muddy path between red reeds under a grey sky",
+"by": "Enrique Blasco",
+"sun": [
+73,
+0
+]
+},
+"blossoms": {
+"what": "heavy pink cherry blossoms",
+"by": "Maks Karochkin",
+"sun": [
+23,
+0
+]
+},
+"icebay": {
+"what": "glacier and quiet icy bay, blue; open water",
+"by": "Ian D. Keating",
+"sun": [
+15,
+0
+],
+"water": 45
+},
+"blackberg": {
+"what": "icebergs of clear and black ice under a dark sky; open water",
+"by": "Acid Pix",
+"sun": [
+97,
+38
+],
+"water": 82
+},
+"icewall": {
+"what": "blue glacier wall against a black sky",
+"by": "Ezer Berdugo",
+"sun": [
+51,
+53
+]
+},
+"mirrorcave": {
+"what": "golden stalactites mirrored in a black cave lake; sky and light stand still; open water",
+"by": "Symphoney Symphoney",
+"sun": [
+15,
+12
+],
+"still": true,
+"water": 48
+},
+"colourcave": {
+"what": "cave lit in blue and red above dark water; sky and light stand still; open water",
+"by": "ckmck",
+"sun": [
+0,
+33
+],
+"still": true,
+"water": 87
+},
+"emptyhall": {
+"what": "abandoned factory hall, cold light at the end; sky and light stand still",
+"by": "Josh Walker",
+"sun": [
+98,
+98
+],
+"still": true
+},
+"rednight": {
+"what": "red light glowing over violet mist and wet ground; sky and light stand still",
+"by": "Jonas Wagner",
+"sun": [
+50,
+39
+],
+"still": true
+},
+"candles": {
+"what": "many thin burning candles in the dark; sky and light stand still",
+"by": "Brian Jeffery Beggerly",
+"sun": [
+60,
+75
+],
+"still": true
+},
+"candle": {
+"what": "one candle flame in the dark; sky and light stand still",
+"by": "Moebius Arts",
+"sun": [
+46,
+41
+],
+"still": true
+},
+"orbit": {
+"what": "the curve of the earth seen from orbit; sky and light stand still",
+"by": "EarthlingX",
+"sun": [
+86,
+48
+],
+"still": true
+},
+"nebula": {
+"what": "golden nebula stream in deep space",
+"by": "Foton AFKGamer",
+"sun": [
+31,
+83
+],
+"horizon": 100
+},
+"searocks": {
+"what": "rock towers in the surf below cliffs",
+"by": "Jon Hurd",
+"sun": [
+55,
+0
+]
+},
+"basaltcoast": {
+"what": "black basalt columns and stones on a dark coast; sky and light stand still",
+"by": "Ben Husmann",
+"sun": [
+71,
+48
+],
+"still": true
+},
+"cliffs": {
+"what": "green cliffs falling into a silver sea",
+"by": "Paul Bowman",
+"sun": [
+33,
+12
+]
+},
+"funfair": {
+"what": "night funfair, ferris wheel and warm lights, blurred",
+"by": "Alisha Vargas",
+"sun": [
+0,
+31
+]
+},
+"riverlights": {
+"what": "city lights and ferris wheels behind a night river",
+"by": "amateur photography by michel",
+"sun": [
+69,
+56
+]
+},
+"ghostlake": {
+"what": "pale mist over a still lake, bare trees, black and white; open water",
+"by": "Paula",
+"sun": [
+22,
+52
+],
+"water": 70
+},
+"mistridge": {
+"what": "hill standing in low mist, sepia",
+"by": "Stuart Heath",
+"sun": [
+35,
+12
+]
+},
+"blackpeak": {
+"what": "sharp black mountain crest with snow, dark ranges behind",
+"by": "awiemuc",
+"sun": [
+25,
+88
+]
+},
+"whitepeak": {
+"what": "steep snowy summit against a deep sky",
+"by": "Julien Menichini",
+"sun": [
+0,
+84
+]
+},
+"crevasse": {
+"what": "blue crevasse going down into the ice; sky and light stand still",
+"by": "lisatozzi",
+"sun": [
+66,
+81
+],
+"still": true
+},
+"icefloes": {
+"what": "turquoise ice blocks drifting on dark water",
+"by": "James Southorn",
+"sun": [
+84,
+52
+]
+},
+"blueice": {
+"what": "deep blue glacier ice, close; sky and light stand still",
+"by": "Zach Dischner",
+"sun": [
+27,
+70
+],
+"still": true
+},
+"longdunes": {
+"what": "long shadows over endless pale dunes",
+"by": "Mike Baird",
+"sun": [
+0,
+0
+],
+"horizon": 20
+},
+"snowcone": {
+"what": "snow topped volcano at dusk",
+"by": "Dave Young",
+"sun": [
+64,
+23
+]
+},
+"craters": {
+"what": "smoking craters and a volcano in morning haze",
+"by": "csm2mk RTW",
+"sun": [
+93,
+22
+]
+},
+"redvolcano": {
+"what": "volcano glowing red in the evening light",
+"by": "krheesy",
+"sun": [
+50,
+3
+]
+},
+"moonpeak": {
+"what": "full moon standing over a pink snow mountain; sky and light stand still",
+"by": "Department of Conservation",
+"sun": [
+49,
+45
+],
+"still": true
+},
+"islandpeak": {
+"what": "black mountain rising out of a sea of clouds",
+"by": "Michael G Winters",
+"sun": [
+17,
+84
+]
+},
+"greentube": {
+"what": "green escalator tunnel going down, empty; sky and light stand still",
+"by": "Jason Tessier",
+"sun": [
+20,
+64
+],
+"still": true
+},
+"metrodeep": {
+"what": "black and white escalator shaft of a metro; sky and light stand still",
+"by": "Barney Moss",
+"sun": [
+51,
+50
+],
+"still": true
+},
+"darkescalator": {
+"what": "dark escalators seen from above; sky and light stand still",
+"by": "ume-y",
+"sun": [
+48,
+42
+],
+"still": true
+},
+"archive": {
+"what": "dark aisle of old bound books, one warm light; sky and light stand still",
+"by": "Luke Jones",
+"sun": [
+91,
+0
+],
+"still": true
+},
+"vaults": {
+"what": "dim hall of stone vaults lit from below; sky and light stand still",
+"by": "Pablo Ibañez",
+"sun": [
+10,
+14
+],
+"still": true
+},
+"cloister": {
+"what": "long gothic passage with light from the side windows; sky and light stand still",
+"by": "Draco2008",
+"sun": [
+28,
+62
+],
+"still": true
+},
+"crypt": {
+"what": "dark stone arches with one warm lamp; sky and light stand still",
+"by": "Paul Walter",
+"sun": [
+29,
+64
+],
+"still": true
+},
+"spiral": {
+"what": "curved spiral staircase seen from below; sky and light stand still",
+"by": "Kristian Thøgersen",
+"sun": [
+50,
+52
+],
+"still": true
+},
+"stonespiral": {
+"what": "stone spiral stairs turning around white light; sky and light stand still",
+"by": "Jose Luis Cernadas Iglesias",
+"sun": [
+50,
+41
+],
+"still": true
+},
+"ironspiral": {
+"what": "iron spiral stairs seen from above, black and white; sky and light stand still",
+"by": "Eirik Refsdal",
+"sun": [
+80,
+20
+],
+"still": true
+},
+"opera": {
+"what": "red and gold balconies of an opera house; sky and light stand still",
+"by": "Ethan Prater",
+"sun": [
+26,
+0
+],
+"still": true
+},
+"operastage": {
+"what": "opera hall with an opening of clouds on its stage; sky and light stand still",
+"by": "scarletgreen",
+"sun": [
+40,
+50
+],
+"still": true
+},
+"orangecurtain": {
+"what": "closed stage curtain lit from below; sky and light stand still",
+"by": "Andrew Hitchcock",
+"sun": [
+19,
+27
+],
+"still": true
+},
+"cinema": {
+"what": "empty cinema with a white screen and rows of seats; sky and light stand still",
+"by": "Peter_Peter",
+"sun": [
+40,
+16
+],
+"still": true
+},
+"redconcert": {
+"what": "red concert haze over the heads of a crowd; sky and light stand still",
+"by": "francois schnell",
+"sun": [
+16,
+0
+],
+"still": true
+},
+"lightburst": {
+"what": "burst of blue and red light from one point; sky and light stand still",
+"by": "Surian Soosay",
+"sun": [
+56,
+33
+],
+"still": true
+},
+"redspots": {
+"what": "red stage lights with one white star; sky and light stand still",
+"by": "Nick Allen",
+"sun": [
+79,
+14
+],
+"still": true
+},
+"fogbridge": {
+"what": "suspension bridge disappearing into fog; sky and light stand still",
+"by": "altair19h50m",
+"sun": [
+3,
+0
+],
+"still": true
+},
+"cranes": {
+"what": "harbour cranes black against a red sky and big sun; sky and light stand still",
+"by": "Moise Nicu",
+"sun": [
+28,
+42
+],
+"still": true
+},
+"blackrocks": {
+"what": "black sea rocks with white surf",
+"by": "Brenda Lily",
+"sun": [
+22,
+9
+]
+},
+"basalt": {
+"what": "dark cliffs in a dark sea",
+"by": "Clark Gregor",
+"sun": [
+26,
+98
+]
+},
+"neonreef": {
+"what": "neon coloured corals, pink and turquoise; sky and light stand still",
+"by": "Walter",
+"sun": [
+55,
+70
+],
+"still": true
+},
+"bluereef": {
+"what": "blue glowing corals in the dark; sky and light stand still",
+"by": "Steven Straiton",
+"sun": [
+68,
+42
+],
+"still": true
+},
+"sunkenship": {
+"what": "railing of a sunken ship in green water; sky and light stand still",
+"by": "marv4mart",
+"sun": [
+40,
+0
+],
+"still": true
+},
+"kelpforest": {
+"what": "swarm of fish between tall kelp in turquoise light; sky and light stand still",
+"by": "Raido",
+"sun": [
+50,
+0
+],
+"still": true
+},
+"autumnfall": {
+"what": "waterfall in a dark autumn forest; sky and light stand still; open water",
+"by": "Daniel Farrell",
+"sun": [
+51,
+0
+],
+"still": true,
+"water": 78
+},
+"thinfall": {
+"what": "thin waterfall down a dark mossy wall; sky and light stand still",
+"by": "Christopher Michel",
+"sun": [
+33,
+0
+],
+"still": true
+},
+"blackstream": {
+"what": "dark stream between mossy banks; sky and light stand still",
+"by": "Steve Glover",
+"sun": [
+50,
+66
+],
+"still": true
+},
+"stormmarsh": {
+"what": "dark marsh and river under heavy clouds",
+"by": "Verity Cridland",
+"sun": [
+12,
+8
+],
+"horizon": 43
+},
+"plumblossom": {
+"what": "pink blossoms on dark branches; sky and light stand still",
+"by": "Carolyn Jewel",
+"sun": [
+57,
+64
+],
+"still": true
+},
+"mill": {
+"what": "windmill black against the last light; sky and light stand still",
+"by": "Jeroen Bennink",
+"sun": [
+15,
+75
+],
+"still": true
+},
+"lamptree": {
+"what": "tree in golden night fog with light streaming through its crown; sky and light stand still",
+"by": "YanceyBoy",
+"sun": [
+75,
+44
+],
+"still": true
+},
+"windtree": {
+"what": "lone windswept tree in morning mist; sky and light stand still",
+"by": "Tonya Lane Rucker",
+"sun": [
+19,
+6
+],
+"still": true
+},
+"misttrees": {
+"what": "river between trees in blue green mist; sky and light stand still; open water",
+"by": "Mike",
+"sun": [
+77,
+0
+],
+"still": true,
+"water": 72
+},
+"winterroad": {
+"what": "black road bending through a snowy foggy forest; sky and light stand still",
+"by": "Mattia Belletti",
+"sun": [
+35,
+0
+],
+"still": true
+},
+"ropebridge": {
+"what": "rope bridge leading into a dark jungle; sky and light stand still",
+"by": "Luke Price",
+"sun": [
+47,
+6
+],
+"still": true
+},
+"mosswood": {
+"what": "glowing green moss over forest rocks; sky and light stand still",
+"by": "Cherrie Mio Rhodes",
+"sun": [
+25,
+0
+],
+"still": true
+},
+"mammatus": {
+"what": "hanging storm clouds over skyscraper tops",
+"by": "schizoform",
+"sun": [
+51,
+0
+],
+"horizon": 82
+},
+"copperclouds": {
+"what": "copper coloured wavy clouds over dark roofs",
+"by": "Flavio Bernardotti",
+"sun": [
+69,
+36
+],
+"horizon": 88
+},
+"torncloud": {
+"what": "torn clouds in a dark blue night",
+"by": "Brisbane Falling",
+"sun": [
+64,
+44
+],
+"horizon": 95
+},
+"moonclouds": {
+"what": "moon breaking through violet night clouds; sky and light stand still",
+"by": "leesamlong",
+"sun": [
+52,
+55
+],
+"still": true
+},
+"tealstorm": {
+"what": "teal storm light under black clouds",
+"by": "arturo61-(new NIKON D5300)",
+"sun": [
+31,
+14
+],
+"horizon": 76
+},
+"magentaclouds": {
+"what": "magenta storm clouds lit from inside",
+"by": "Bruce Guenter",
+"sun": [
+51,
+33
+],
+"horizon": 100
+},
+"saltflat": {
+"what": "white salt desert under a deep blue sky",
+"by": "GAGman /かなやん",
+"sun": [
+49,
+98
+],
+"horizon": 50
+},
+"fieryedge": {
+"what": "burning orange sky over a dark ridge",
+"by": "Ray Ashley",
+"sun": [
+34,
+31
+],
+"horizon": 43
+},
+"pinksun": {
+"what": "small pink sun in blue and violet haze; sky and light stand still",
+"by": "Roberto Verzo",
+"sun": [
+49,
+72
+],
+"still": true
+},
+"fairdusk": {
+"what": "roller coaster black against a golden sunset; sky and light stand still",
+"by": "Eden, Janine and Jim",
+"sun": [
+39,
+64
+],
+"still": true
+},
+"whitesands": {
+"what": "white sand dunes after sunset",
+"by": "Kyle Magnuson",
+"sun": [
+6,
+41
+],
+"horizon": 48
+},
+"dandelion": {
+"what": "dandelion black in front of a low golden sun; sky and light stand still",
+"by": "Holly Victoria Norval",
+"sun": [
+26,
+47
+],
+"still": true
+},
+"rainbowhills": {
+"what": "rainbow over golden hills under a dark sky; sky and light stand still",
+"by": "Rocky Raybell",
+"sun": [
+46,
+47
+],
+"still": true
+},
+"bluenight": {
+"what": "starry blue night over a black mountain slope",
+"by": "Jewel Tseng",
+"sun": [
+78,
+83
+]
+},
+"desertstars": {
+"what": "deep blue starry sky over a dark plain",
+"by": "My Discovery",
+"sun": [
+68,
+77
+],
+"horizon": 75
+},
+"milkymist": {
+"what": "milky way above mountains in mist",
+"by": "truebacarlos",
+"sun": [
+55,
+61
+]
+},
+"redstars": {
+"what": "starry red night sky over snowy mountains",
+"by": "dave.see",
+"sun": [
+52,
+75
+],
+"horizon": 80
+},
+"thinring": {
+"what": "thin ring of an eclipse in dark clouds; sky and light stand still",
+"by": "t-mizo",
+"sun": [
+38,
+45
+],
+"still": true
+},
+"diamondring": {
+"what": "black sun with one flashing diamond of light; sky and light stand still",
+"by": "David Byrne",
+"sun": [
+34,
+69
+],
+"still": true
+},
+"firering": {
+"what": "ring of fire of an eclipse in black; sky and light stand still",
+"by": "Yoozigen 10th anniversary(2006~)",
+"sun": [
+43,
+38
+],
+"still": true
+},
+"flashring": {
+"what": "eclipse with long rays breaking out; sky and light stand still",
+"by": "Ashutosh Ojha",
+"sun": [
+35,
+19
+],
+"still": true
+},
+"cloudmoon": {
+"what": "thin moon behind torn silver clouds",
+"by": "Carl Milner",
+"sun": [
+48,
+50
+]
+},
+"snowhuts": {
+"what": "snowed in cabins with warm windows at night",
+"by": "Mark Hill",
+"sun": [
+66,
+69
+]
+},
+"frostwindow": {
+"what": "frost flowers around a dark hole in a window; sky and light stand still",
+"by": "Mike Lewinski",
+"sun": [
+9,
+86
+],
+"still": true
+},
+"icicles": {
+"what": "white icicles hanging in a dark cave; sky and light stand still",
+"by": "cisc1970",
+"sun": [
+99,
+61
+],
+"still": true
+},
+"icetunnel": {
+"what": "turquoise ice wall in a cave; sky and light stand still",
+"by": "Gilad Rom",
+"sun": [
+29,
+23
+],
+"still": true
+},
+"frozenfall": {
+"what": "frozen turquoise waterfall in a cave; sky and light stand still",
+"by": "2il org",
+"sun": [
+20,
+42
+],
+"still": true
+},
+"iceriver": {
+"what": "dark river through a tunnel of ice; sky and light stand still; open water",
+"by": "Derek Gavey",
+"sun": [
+55,
+59
+],
+"still": true,
+"water": 55
+},
+"marble": {
+"what": "turquoise marble cave over clear water; sky and light stand still; open water",
+"by": "Javier Vieras",
+"sun": [
+45,
+0
+],
+"still": true,
+"water": 62
+},
+"violetsnow": {
+"what": "violet snowy avenue of tall trees; sky and light stand still",
+"by": "一元 马",
+"sun": [
+75,
+98
+],
+"still": true
+},
+"firewood": {
+"what": "wall of deep red flames; sky and light stand still",
+"by": "Morgennebel",
+"sun": [
+60,
+72
+],
+"still": true
+},
+"sparkcircle": {
+"what": "whirl of sparkler light in the dark; sky and light stand still",
+"by": "padsbrother",
+"sun": [
+40,
+48
+],
+"still": true
+},
+"violetsmoke": {
+"what": "violet smoke curling in black; sky and light stand still",
+"by": "Jack Gordon",
+"sun": [
+18,
+12
+],
+"still": true
+},
+"goldsmoke": {
+"what": "golden smoke curling in black; sky and light stand still",
+"by": "pato garza",
+"sun": [
+15,
+69
+],
+"still": true
+},
+"burntplain": {
+"what": "smoke rising over a burnt plain",
+"by": "U.S. Fish and Wildlife Service Southeast",
+"sun": [
+99,
+11
+]
+},
+"firefield": {
+"what": "burning field on the horizon at night; sky and light stand still",
+"by": "Hypnotica Studios Infinite",
+"sun": [
+45,
+45
+],
+"still": true
+},
+"burninghill": {
+"what": "hill covered with fires at night",
+"by": "Sergio Jordá Gregori",
+"sun": [
+39,
+39
+]
+},
+"fireclouds": {
+"what": "orange clouds burning over a dark ridge at night",
+"by": "Langfia Ayeona",
+"sun": [
+59,
+48
+]
+},
+"refinery": {
+"what": "refinery towers in the night; sky and light stand still",
+"by": "pato garza",
+"sun": [
+75,
+81
+],
+"still": true
+},
+"nightcranes": {
+"what": "harbour cranes in the blue night; sky and light stand still",
+"by": "Dennis Hamilton",
+"sun": [
+53,
+33
+],
+"still": true
+},
+"runway": {
+"what": "plane standing on a dark airfield under golden clouds",
+"by": "Tristan Ferne",
+"sun": [
+17,
+19
+]
+},
+"stainedglass": {
+"what": "dark cathedral with glowing coloured windows; sky and light stand still",
+"by": "Montse PB",
+"sun": [
+80,
+53
+],
+"still": true
+},
+"curtainroom": {
+"what": "dark room with one bright curtained window; sky and light stand still",
+"by": "Un Bolshakov",
+"sun": [
+41,
+52
+],
+"still": true
+},
+"ruinroom": {
+"what": "ruined dark room with light from a small window; sky and light stand still",
+"by": "Kuba Bożanowski",
+"sun": [
+69,
+47
+],
+"still": true
+},
+"bookaisle": {
+"what": "long aisle of books towards a bright light; sky and light stand still",
+"by": "Cofrin Library",
+"sun": [
+51,
+61
+],
+"still": true
+},
+"silklanterns": {
+"what": "coloured silk lanterns in the evening; sky and light stand still",
+"by": "ND Strupler",
+"sun": [
+25,
+52
+],
+"still": true
+},
+"redlanterns": {
+"what": "many red paper lanterns in the dark; sky and light stand still",
+"by": "Tatsuo Yamashita",
+"sun": [
+62,
+77
+],
+"still": true
+},
+"mosaiclamps": {
+"what": "hundreds of coloured mosaic lamps; sky and light stand still",
+"by": "rob Stoeltje",
+"sun": [
+74,
+33
+],
+"still": true
+},
+"bluebeams": {
+"what": "blue concert beams over a dark crowd; sky and light stand still",
+"by": "lastnightsshoes",
+"sun": [
+40,
+56
+],
+"still": true
+},
+"chairswing": {
+"what": "glowing red swing carousel at dusk; sky and light stand still",
+"by": "Alexandre Normand",
+"sun": [
+28,
+77
+],
+"still": true
+},
+"goldcarousel": {
+"what": "golden swing carousel at night; sky and light stand still",
+"by": "cofiem",
+"sun": [
+43,
+12
+],
+"still": true
+},
+"ghostship": {
+"what": "black shipwreck on a grey beach",
+"by": "Chris Pearson",
+"sun": [
+40,
+0
+]
+},
+"windfarm": {
+"what": "wind turbines in pink dusk; sky and light stand still",
+"by": "Luke Jones",
+"sun": [
+0,
+28
+],
+"still": true
+},
+"redcanyon": {
+"what": "last red light on canyon walls",
+"by": "fdx1999",
+"sun": [
+50,
+0
+]
+},
+"gorge": {
+"what": "narrow dark gorge with a violet river; sky and light stand still",
+"by": "GanMed64",
+"sun": [
+62,
+0
+],
+"still": true
+},
+"redcave": {
+"what": "red cave opening into a green one; sky and light stand still",
+"by": "the paleobear",
+"sun": [
+12,
+56
+],
+"still": true
+},
+"cavelight": {
+"what": "white light breaking into a black cave; sky and light stand still",
+"by": "Nate Angell",
+"sun": [
+35,
+44
+],
+"still": true
+},
+"steamplain": {
+"what": "steam rising over a cold plain in blue evening",
+"by": "Carlos Varela",
+"sun": [
+66,
+11
+]
+},
+"goldenpool": {
+"what": "golden lights mirrored in dark water under willows; sky and light stand still",
+"by": "Alonso Javier Torres",
+"sun": [
+73,
+62
+],
+"still": true
+},
+"waterlanterns": {
+"what": "paper lanterns floating on black water at night; sky and light stand still",
+"by": "Liza",
+"sun": [
+94,
+98
+],
+"still": true
+}
+}

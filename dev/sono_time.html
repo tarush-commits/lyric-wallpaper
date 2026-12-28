@@ -1,0 +1,15 @@
+<!DOCTYPE html><meta charset="utf-8"><title>working</title><pre id="o"></pre>
+<!-- How long this computer's graphics chip needs for Sonoverse. Serve the source folder, open dev/sono_time.html, wait for the title "done". -->
+<base href="../web/"><script src="sono-gl.js"></script><script src="fx.js"></script>
+<script>
+(async () => {
+  const out = document.getElementById('o'), say = t => { out.textContent += t + '\n'; }, wait = ms => new Promise(r => setTimeout(r, ms));
+  try {
+    let c = new Cosmos(document.createElement('canvas')); const d = c.gl.getExtension('WEBGL_debug_renderer_info'); say(c.gl.getParameter(d ? d.UNMASKED_RENDERER_WEBGL : c.gl.RENDERER));
+    let t = performance.now(); await c.ready(); say(`everything ready: ${Math.round(performance.now() - t)} ms`);
+    const gl = c.gl, look = { seed: [.3, .6, .2], deep: [.02, .03, .05], mid: [.1, .2, .1], base: [.3, .3, .2], high: [.8, .7, .6], sea: 1, air: 1, green: 1, cities: 1, gold: 1, dust: .5, cold: .5 };
+    for (const kind of [0, 1, 2, 3, 4, 5]) for (const size of [256, 1024]) { const q = c.cube(size, 3); t = performance.now(); for (let i = 0; i < 6; i++) c.side(q, 'ground', { ...look, kind }); const p = new Uint8Array(4); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, p); say(`ground ${kind} at ${size}, six sides: ${Math.round(performance.now() - t)} ms, error ${gl.getError()}`); c.drop(q); await wait(20); }
+    document.title = 'done';
+  } catch (e) { say('FAILED ' + e.message); document.title = 'failed'; }
+})();
+</script>

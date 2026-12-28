@@ -1,0 +1,112 @@
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2);font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:Bodoni;src:url(fonts/bodoni-italic.woff2);font-weight:400 900;font-style:italic}
+@font-face{font-family:Bricolage;src:url(fonts/bricolage.woff2);font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:Instrument;src:url(fonts/instrument.woff2);font-weight:400 700;font-stretch:75% 100%}
+
+:root{
+  --base:#22201d;--deep:#111;--light:#f4eee2;--accent:#d8a04a;--ink:#f4eee2;
+  --u:1vw;
+  --text:Instrument,"Segoe UI Variable Text","Nirmala UI","Yu Gothic UI","Malgun Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:var(--base);cursor:default;user-select:none}
+#stage,.layer{position:absolute;inset:0}
+.layer{pointer-events:none}
+#stage{overflow:hidden;color:var(--ink);font-family:var(--text)}
+#backdrop,#subject{background-size:100% 100%;will-change:transform}
+
+#behind{z-index:1}#disc,#edge,#shade,#subject,#sheen,#near{z-index:2}#front,#card,#dust{z-index:3}#debris{z-index:1}#dock,#trail{z-index:4}#grain{z-index:5}#veil{z-index:6}
+/* on a slower computer the extras go first */
+.lite :is(#dust,#sheen,#rain){display:none!important}.lite #grain{display:none}
+canvas.layer{width:100%;height:100%}#shade{display:none}[data-kind=figure] #shade{display:block}#land,#near,#sheen,#disc,#shine{display:none}
+/* while the graphics chip has lost the pictures drawn with it, the plain picture stands in; a lost canvas would show white */
+#still{display:none;background-size:100% 100%}.mending #still{display:block}.mending :is(#rain,#backdrop,#land,#near,#shine,#dots,#film,#mist,#sheet){display:none!important}
+#still,canvas#backdrop{left:-28%;top:-3%;width:156%;height:106%}
+[data-kind=scene] :is(#land,#near),[data-kind=print] #disc,:is([data-kind=print],[data-kind=figure]) #sheen{display:block}
+/* in a scene the words stand in the landscape, behind only what is near */
+#land,#shine,#dots,#divine,#film,#sheet,#rain{z-index:0}
+#divine,#film,#sheet,#mist,#rain{display:none}
+#sheet{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}#sheet canvas{display:block;box-shadow:0 26px 70px rgb(0 0 0/.6)}
+/* the air of the film drifts in front of the artist's feet, so that the photo stands in it */
+#mist{z-index:2;background:linear-gradient(to top,var(--air) 0,color-mix(in srgb,var(--air) 55%,transparent) 16%,transparent 46%)}
+.rolling #grain{display:none}
+/* the artist becomes a paper cut-out: a white edge drawn once behind the photo, never anything on it */
+#edge{display:none;will-change:transform}
+/* once a song's own world fills the screen, nothing behind it is worked out any more */
+.whole :is(#backdrop,#debris,#land,#sheen,#disc,#dust,#shade){display:none!important}
+.whole #behind{visibility:hidden}   /* still there, because words are measured in it */
+#pool{position:absolute;left:-25vw;top:-25vw;width:50vw;height:50vw;opacity:0;pointer-events:none;background:radial-gradient(closest-side,color-mix(in srgb,var(--deep) 60%,transparent),color-mix(in srgb,var(--deep) 42%,transparent) 42%,transparent)}[data-kind=scene] #subject{display:none}
+/* the grain carries its own strength in its pixels: blending it with the picture would make the chip work out the whole screen twice */
+#grain{pointer-events:none}
+
+/* Poster and idle: words cut to fit the space beside the subject, tucked behind it */
+.row{position:absolute;left:0;top:0;white-space:pre;transform-origin:0 0;line-height:1;color:var(--ink)}
+.w{display:inline-block;will-change:transform,opacity}
+.l{display:inline-block;font-style:inherit;white-space:pre}.solid{white-space:nowrap}
+.heavy{font-family:Archivo,"Nirmala UI","Yu Gothic UI","Malgun Gothic",sans-serif;font-weight:800;font-stretch:72%;text-transform:uppercase;letter-spacing:-.012em}
+.sharp{font-family:Bodoni,"Nirmala UI","Yu Mincho","Malgun Gothic",serif;font-style:italic;font-weight:560;letter-spacing:-.02em}
+.soft{font-family:Bricolage,"Nirmala UI","Yu Gothic UI","Malgun Gothic",sans-serif;font-weight:640;letter-spacing:-.035em}
+
+/* Conversation */
+.bubble{position:absolute;max-width:var(--col);padding:.62em .95em .68em;font-size:2.15vw;line-height:1.22;font-weight:520;letter-spacing:-.008em;border-radius:1.15em;text-wrap:balance;will-change:transform,opacity}
+.bubble.them{background:var(--them);color:var(--themInk);border-bottom-left-radius:.22em;transform-origin:0 100%}
+.bubble.me{background:var(--me);color:var(--meInk);border-bottom-right-radius:.22em;transform-origin:100% 100%}
+
+/* Player card: the resting scene, and the home of quiet lines */
+#card{position:absolute;left:var(--cx,50%);top:var(--cy,47%);width:calc(var(--u)*78);height:calc(var(--u)*28.4);margin:calc(var(--u)*-14.2) 0 0 calc(var(--u)*-39);padding:calc(var(--u)*1.9);display:flex;gap:calc(var(--u)*2.4);border-radius:calc(var(--u)*3.3);
+  background:color-mix(in srgb,var(--deep) 74%,transparent);color:#fff;box-shadow:0 calc(var(--u)*2.4) calc(var(--u)*5) calc(var(--u)*-1) color-mix(in srgb,var(--deep) 45%,transparent)}
+#art{flex:none;height:100%;aspect-ratio:var(--art,1);border-radius:calc(var(--u)*1.7);background-size:cover}
+#info{flex:1;min-width:0;display:flex;flex-direction:column;padding:calc(var(--u)*.9) calc(var(--u)*1.6) 0 0}
+#info h1,#info h2{font-size:calc(var(--u)*2.45);line-height:1.24;letter-spacing:-.018em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#info h1{font-weight:620}
+#info h2{font-weight:440;opacity:.68}
+#source{font-size:calc(var(--u)*1.3);font-weight:460;opacity:.72;margin-bottom:calc(var(--u)*.35)}
+#time{display:flex;align-items:center;gap:calc(var(--u)*1.1);margin-top:calc(var(--u)*1.7);font-size:calc(var(--u)*1.32);font-weight:480;font-variant-numeric:tabular-nums}
+#time i{flex:1;height:calc(var(--u)*.72);border-radius:calc(var(--u)*1);background:rgb(255 255 255/.28);overflow:hidden}
+#time b{display:block;height:100%;width:100%;background:rgb(255 255 255/.88);transform-origin:0 0}
+#slot{position:relative;flex:1}
+#controls{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:calc(var(--u)*6.4);padding-top:calc(var(--u)*.6)}
+#controls button{all:unset;cursor:pointer;transition:background .15s,transform .15s;padding:calc(var(--u)*.8);border-radius:calc(var(--u)*1)}
+#controls button:hover{background:rgb(255 255 255/.12)}
+#controls button:focus-visible{outline:2px solid #fff}
+#controls svg{display:block;height:calc(var(--u)*2.3);fill:#fff}
+#controls [data-do=toggle] svg{height:calc(var(--u)*3.6)}
+#line{pointer-events:none;position:absolute;inset:calc(var(--u)*1.5) 0 0;font-size:calc(var(--u)*2.7);line-height:1.16;font-weight:560;letter-spacing:-.022em;text-wrap:balance}
+
+/* covers the moment one song's world is swapped for the next */
+#veil{background:var(--base);opacity:0;pointer-events:none}
+
+/* light passing over the artist: only ever on top of the photo, never in it */
+#sheen{mix-blend-mode:soft-light;-webkit-mask:0 0/100% 100% no-repeat}
+#sheen i{position:absolute;inset:0;background:linear-gradient(105deg,transparent 14%,#fff 50%,transparent 86%);will-change:transform}
+/* the record behind a cover that has no figure in it */
+#disc{position:absolute;border-radius:50%;background:radial-gradient(circle,#0000 0 17%,#0c0c0e 17.4%),repeating-radial-gradient(circle,#141417 0 1.5px,#1e1e22 2.5px 4px);background-blend-mode:normal;box-shadow:0 1.4vw 2.6vw rgb(0 0 0/.35);overflow:hidden}
+#disc::before{content:"";position:absolute;inset:0;background:conic-gradient(from 20deg,#fff0 0 8%,#ffffff38 13%,#fff0 19% 55%,#ffffff2e 63%,#fff0 70%)}
+#disc i{position:absolute;inset:32%;border-radius:50%;background:center/cover;box-shadow:0 0 0 2px #0008}
+#disc i::after{content:"";position:absolute;inset:45%;border-radius:50%;background:var(--base)}
+
+.bubble,#behind .w{pointer-events:auto}
+.row.two{color:var(--alt)}
+.crack{-webkit-text-fill-color:transparent;position:relative}
+.crack::before,.crack::after{content:attr(data-text);position:absolute;left:0;top:0;-webkit-text-fill-color:currentColor}
+.crack::before{clip-path:polygon(-10% -30%,58% -30%,44% 38%,60% 52%,42% 130%,-10% 130%);transform:translate(calc(var(--c)*-.035em),calc(var(--c)*.02em)) rotate(calc(var(--c)*-3.5deg))}
+.crack::after{clip-path:polygon(58% -30%,110% -30%,110% 130%,42% 130%,60% 52%,44% 38%);transform:translate(calc(var(--c)*.05em),calc(var(--c)*.06em)) rotate(calc(var(--c)*5deg))}
+.dots{position:absolute;inset:0;display:flex;align-items:center;gap:.32em;padding-left:1em}
+.dots i{width:.36em;height:.36em;border-radius:50%;background:currentColor;opacity:.75}
+
+.piece{position:absolute;left:0;top:0;display:block;will-change:transform}
+.piece b{position:absolute;left:0;font-weight:inherit;white-space:pre}
+
+/* the small player that stays with the lyrics: hidden until the pointer comes near */
+#dock{position:absolute;left:var(--cx,50%);height:calc(var(--u)*4.6);width:calc(var(--u)*52);margin-left:calc(var(--u)*-26);padding:0 calc(var(--u)*1.6);display:flex;align-items:center;gap:calc(var(--u)*1.1);
+  border-radius:calc(var(--u)*2.3);color:var(--ink);font-size:calc(var(--u)*1.2);font-weight:520;font-variant-numeric:tabular-nums;transition:background .25s,color .25s,opacity .3s}
+#dock button,#dock span{opacity:0;transition:opacity .25s}
+#dock button{all:unset;opacity:0;cursor:pointer;padding:calc(var(--u)*.6);border-radius:calc(var(--u)*.8);transition:opacity .25s,background .15s,transform .15s}
+#dock svg{display:block;height:calc(var(--u)*1.25);fill:currentColor}
+#dock .scrub{flex:1;height:calc(var(--u)*.34);border-radius:1vw;background:color-mix(in srgb,currentColor 24%,transparent);overflow:hidden;transition:height .2s}
+#dock .scrub b{display:block;height:100%;background:currentColor;transform-origin:0 0}
+#dock.close{background:color-mix(in srgb,var(--deep) 90%,transparent);color:#fff}
+#dock.close :is(button,span){opacity:1}
+#dock.close .scrub{height:calc(var(--u)*.7)}
+button.hot{background:rgb(255 255 255/.16)!important;transform:scale(1.12)}
+.scrub.hot{outline:calc(var(--u)*.22) solid rgb(255 255 255/.22)}
